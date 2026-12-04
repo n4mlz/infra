@@ -38,7 +38,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: chart-review
-          image: ghcr.io/xlair-dev/chart-review:latest@sha256:41c86ab24fe0a37abf524306daf410547c16857fb77c8851b1c585a6ee0a4844 # {"$imagepolicy": "flux-system:chart-review"}
+          image: ghcr.io/xlair-dev/chart-review:latest@sha256:c333c8c630015016ebc7902f62656f9f533622d85bf61f908fc021b6cbd7a803 # {"$imagepolicy": "flux-system:chart-review"}
           ports:
             - name: http
               containerPort: 3000
