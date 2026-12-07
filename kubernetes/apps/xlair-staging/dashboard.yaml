@@ -37,7 +37,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: dashboard
-          image: ghcr.io/xlair-dev/dashboard:latest@sha256:457faeb5798bb86f7d34422a2bbce841465f6a0fcc57d31836f960fca6abfc2f # {"$imagepolicy": "flux-system:xlair-staging-dashboard"}
+          image: ghcr.io/xlair-dev/dashboard:latest@sha256:7bd3f3fb7f12b2c6f5124a7e9dcaebe3d4c410eb04171162011165ad8818363d # {"$imagepolicy": "flux-system:xlair-staging-dashboard"}
           ports:
             - name: http
               containerPort: 3000
