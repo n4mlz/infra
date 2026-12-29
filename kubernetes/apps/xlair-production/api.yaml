@@ -37,7 +37,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: api
-          image: ghcr.io/xlair-dev/xlair-api:latest@sha256:247bfe7ede1ed4b8c020452fb4da034a1ea5e2ecc0c911bc635443ed30e36dac # {"$imagepolicy": "flux-system:xlair-production-api"}
+          image: ghcr.io/xlair-dev/xlair-api:latest@sha256:4b3e259244351bb844a135e8722b0a5b24bcb36a3b6be650956d4cfd5563c793 # {"$imagepolicy": "flux-system:xlair-production-api"}
           ports:
             - name: http
               containerPort: 8080
