@@ -37,7 +37,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: website
-          image: ghcr.io/xlair-dev/xlair.dev:latest@sha256:77ff04edea8981f7bd2be8cf43bab5eaeb0d545e9c7a7a3a9017e7d7205c95cf # {"$imagepolicy": "flux-system:xlair-website"}
+          image: ghcr.io/xlair-dev/xlair.dev:latest@sha256:ab0e2130e543468cafdf0f5bdad925c74127dc08f63913f9249edf12183b1c83 # {"$imagepolicy": "flux-system:xlair-website"}
           ports:
             - name: http
               containerPort: 3000
